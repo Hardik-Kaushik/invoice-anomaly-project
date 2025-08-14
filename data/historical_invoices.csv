@@ -1,0 +1,526 @@
+supplier,item,quantity,unit_price,total,label
+Global Paper Corp,Envelopes (Box of 100),5,395.22,1976.11,normal
+Global Paper Corp,A4 Paper Ream,1,241.41,241.41,normal
+Global Paper Corp,A4 Paper Ream,7,243.62,1705.34,normal
+Tech Innovators Inc.,Wireless Mouse,5,1517.94,7589.7,normal
+Tech Innovators Inc.,Laptop Stand,8,2059.72,16477.78,normal
+Tech Innovators Inc.,Wireless Mouse,2,1488.39,2976.78,normal
+Tech Innovators Inc.,Laptop Stand,9,2061.6,18554.44,normal
+Global Paper Corp,A4 Paper Ream,8,248.39,1987.15,normal
+Tech Innovators Inc.,USB-C Cable,8,840.11,6720.85,normal
+Tech Innovators Inc.,Wireless Mouse,4,1495.14,5980.57,normal
+Global Paper Corp,Envelopes (Box of 100),5,395.75,1978.75,normal
+Tech Innovators Inc.,Laptop Stand,6,2034.41,12206.48,normal
+Global Paper Corp,Envelopes (Box of 100),12,390.08,4681.02,normal
+Global Paper Corp,Envelopes (Box of 100),12,403.73,4844.72,normal
+Tech Innovators Inc.,USB-C Cable,9,791.41,7122.71,normal
+Office Supplies Co.,A4 Paper Ream,7,247.18,1730.29,normal
+Global Paper Corp,A4 Paper Ream,1,241.22,241.22,normal
+Global Paper Corp,A4 Paper Ream,6,247.08,1482.48,normal
+Office Supplies Co.,Ink Cartridge,12,2998.63,35983.51,normal
+Office Supplies Co.,Stapler,7,500.76,3505.32,normal
+Tech Innovators Inc.,Wireless Mouse,9,1473.58,13262.26,normal
+Tech Innovators Inc.,Wireless Mouse,3,1468.19,4404.56,normal
+Tech Innovators Inc.,USB-C Cable,12,786.95,9443.35,normal
+Global Paper Corp,Envelopes (Box of 100),1,392.85,392.85,normal
+Tech Innovators Inc.,Wireless Mouse,12,1519.44,18233.33,normal
+Global Paper Corp,A4 Paper Ream,1,246.09,246.09,normal
+Tech Innovators Inc.,Wireless Mouse,14,1490.05,20860.67,normal
+Global Paper Corp,Envelopes (Box of 100),1,399.63,399.63,normal
+Office Supplies Co.,A4 Paper Ream,3,249.77,749.31,normal
+Office Supplies Co.,Stapler,10,486.08,4860.79,normal
+Tech Innovators Inc.,USB-C Cable,5,779.26,3896.32,normal
+Global Paper Corp,Envelopes (Box of 100),9,410.22,3691.96,normal
+Office Supplies Co.,A4 Paper Ream,6,247.18,1483.09,normal
+Global Paper Corp,A4 Paper Ream,8,239.05,1912.44,normal
+Office Supplies Co.,Ink Cartridge,14,2973.56,41629.83,normal
+Global Paper Corp,A4 Paper Ream,10,245.4,2454.0,normal
+Global Paper Corp,Envelopes (Box of 100),12,403.51,4842.12,normal
+Tech Innovators Inc.,Laptop Stand,6,1955.44,11732.62,normal
+Tech Innovators Inc.,Wireless Mouse,1,1464.05,1464.05,normal
+Tech Innovators Inc.,Laptop Stand,6,1936.39,11618.32,normal
+Global Paper Corp,A4 Paper Ream,1,247.38,247.38,normal
+Global Paper Corp,Envelopes (Box of 100),3,392.94,1178.82,normal
+Tech Innovators Inc.,USB-C Cable,11,825.12,9076.36,normal
+Tech Innovators Inc.,USB-C Cable,3,781.76,2345.28,normal
+Office Supplies Co.,Stapler,9,506.6,4559.39,normal
+Tech Innovators Inc.,Wireless Mouse,12,1473.61,17683.3,normal
+Office Supplies Co.,Stapler,1,521.41,521.41,normal
+Tech Innovators Inc.,USB-C Cable,4,802.53,3210.11,normal
+Office Supplies Co.,Ink Cartridge,13,2899.54,37694.07,normal
+Tech Innovators Inc.,Laptop Stand,13,1981.43,25758.65,normal
+Office Supplies Co.,Ink Cartridge,13,3036.16,39470.08,normal
+Tech Innovators Inc.,Wireless Mouse,1,1462.97,1462.97,normal
+Global Paper Corp,Envelopes (Box of 100),5,397.11,1985.53,normal
+Office Supplies Co.,A4 Paper Ream,12,249.91,2998.91,normal
+Global Paper Corp,A4 Paper Ream,14,241.89,3386.42,normal
+Office Supplies Co.,A4 Paper Ream,12,254.09,3049.07,normal
+Tech Innovators Inc.,Wireless Mouse,13,1504.1,19553.34,normal
+Tech Innovators Inc.,USB-C Cable,2,826.26,1652.52,normal
+Tech Innovators Inc.,Wireless Mouse,14,1442.46,20194.4,normal
+Global Paper Corp,Envelopes (Box of 100),1,395.62,395.62,normal
+Tech Innovators Inc.,USB-C Cable,11,763.45,8397.92,normal
+Tech Innovators Inc.,USB-C Cable,13,806.3,10481.87,normal
+Tech Innovators Inc.,Laptop Stand,5,2013.85,10069.25,normal
+Global Paper Corp,A4 Paper Ream,5,249.59,1247.94,normal
+Tech Innovators Inc.,Laptop Stand,7,1990.3,13932.08,normal
+Global Paper Corp,Envelopes (Box of 100),12,393.85,4726.18,normal
+Global Paper Corp,A4 Paper Ream,8,242.63,1941.03,normal
+Office Supplies Co.,Stapler,13,503.8,6549.46,normal
+Office Supplies Co.,Ink Cartridge,13,2978.58,38721.54,normal
+Office Supplies Co.,Stapler,12,508.79,6105.5,normal
+Global Paper Corp,A4 Paper Ream,1,241.01,241.01,normal
+Global Paper Corp,Envelopes (Box of 100),10,393.68,3936.76,normal
+Global Paper Corp,A4 Paper Ream,10,247.07,2470.68,normal
+Global Paper Corp,Envelopes (Box of 100),1,400.65,400.65,normal
+Tech Innovators Inc.,Wireless Mouse,10,1569.97,15699.67,normal
+Global Paper Corp,Envelopes (Box of 100),13,407.64,5299.37,normal
+Office Supplies Co.,Stapler,3,506.66,1519.98,normal
+Tech Innovators Inc.,USB-C Cable,13,791.55,10290.14,normal
+Office Supplies Co.,Stapler,2,495.17,990.35,normal
+Office Supplies Co.,Ink Cartridge,11,2942.06,32362.67,normal
+Global Paper Corp,Envelopes (Box of 100),13,411.29,5346.8,normal
+Tech Innovators Inc.,Wireless Mouse,14,1467.1,20539.34,normal
+Office Supplies Co.,Ink Cartridge,8,3092.21,24737.7,normal
+Tech Innovators Inc.,Laptop Stand,10,2007.77,20077.74,normal
+Office Supplies Co.,Stapler,5,492.28,2461.38,normal
+Global Paper Corp,A4 Paper Ream,4,245.47,981.9,normal
+Tech Innovators Inc.,Laptop Stand,8,1968.24,15745.91,normal
+Tech Innovators Inc.,USB-C Cable,13,803.62,10447.03,normal
+Tech Innovators Inc.,Wireless Mouse,12,1502.83,18033.96,normal
+Office Supplies Co.,A4 Paper Ream,10,251.31,2513.11,normal
+Tech Innovators Inc.,USB-C Cable,9,798.99,7190.95,normal
+Tech Innovators Inc.,Laptop Stand,14,2004.7,28065.86,normal
+Tech Innovators Inc.,Wireless Mouse,2,1516.07,3032.14,normal
+Tech Innovators Inc.,Wireless Mouse,6,1489.79,8938.73,normal
+Tech Innovators Inc.,USB-C Cable,10,805.08,8050.81,normal
+Tech Innovators Inc.,Laptop Stand,4,1959.52,7838.09,normal
+Office Supplies Co.,Ink Cartridge,14,3062.2,42870.79,normal
+Tech Innovators Inc.,Laptop Stand,14,2011.66,28163.2,normal
+Office Supplies Co.,A4 Paper Ream,8,248.55,1988.43,normal
+Tech Innovators Inc.,Laptop Stand,10,1996.68,19966.79,normal
+Global Paper Corp,A4 Paper Ream,2,238.71,477.42,normal
+Tech Innovators Inc.,USB-C Cable,8,784.58,6276.65,normal
+Tech Innovators Inc.,Wireless Mouse,14,1465.45,20516.23,normal
+Office Supplies Co.,A4 Paper Ream,1,247.81,247.81,normal
+Global Paper Corp,A4 Paper Ream,6,245.54,1473.26,normal
+Tech Innovators Inc.,Wireless Mouse,5,1488.77,7443.83,normal
+Global Paper Corp,A4 Paper Ream,6,246.03,1476.16,normal
+Global Paper Corp,A4 Paper Ream,7,240.93,1686.49,normal
+Tech Innovators Inc.,Laptop Stand,12,1949.21,23390.48,normal
+Global Paper Corp,Envelopes (Box of 100),12,397.08,4764.96,normal
+Global Paper Corp,A4 Paper Ream,4,248.6,994.42,normal
+Tech Innovators Inc.,Laptop Stand,14,1926.15,26966.06,normal
+Office Supplies Co.,Stapler,14,485.4,6795.63,normal
+Tech Innovators Inc.,Laptop Stand,2,2047.56,4095.12,normal
+Tech Innovators Inc.,Laptop Stand,1,2011.03,2011.03,normal
+Global Paper Corp,A4 Paper Ream,14,248.81,3483.35,normal
+Tech Innovators Inc.,Laptop Stand,14,2050.46,28706.39,normal
+Tech Innovators Inc.,Wireless Mouse,2,1505.19,3010.38,normal
+Office Supplies Co.,Ink Cartridge,12,3033.3,36399.61,normal
+Office Supplies Co.,Stapler,10,506.07,5060.72,normal
+Global Paper Corp,Envelopes (Box of 100),3,380.98,1142.95,normal
+Tech Innovators Inc.,Laptop Stand,11,2017.19,22189.11,normal
+Global Paper Corp,Envelopes (Box of 100),11,399.59,4395.44,normal
+Tech Innovators Inc.,Laptop Stand,4,2031.58,8126.34,normal
+Office Supplies Co.,Ink Cartridge,12,2952.78,35433.31,normal
+Tech Innovators Inc.,USB-C Cable,7,801.47,5610.26,normal
+Tech Innovators Inc.,USB-C Cable,7,807.27,5650.92,normal
+Global Paper Corp,A4 Paper Ream,12,244.56,2934.71,normal
+Tech Innovators Inc.,Laptop Stand,4,2003.35,8013.39,normal
+Tech Innovators Inc.,Laptop Stand,13,1977.85,25712.1,normal
+Tech Innovators Inc.,Laptop Stand,8,1968.44,15747.54,normal
+Tech Innovators Inc.,USB-C Cable,6,810.31,4861.89,normal
+Office Supplies Co.,Stapler,10,512.98,5129.84,normal
+Global Paper Corp,Envelopes (Box of 100),13,398.65,5182.42,normal
+Global Paper Corp,A4 Paper Ream,12,245.52,2946.24,normal
+Office Supplies Co.,Ink Cartridge,14,2961.42,41459.91,normal
+Global Paper Corp,Envelopes (Box of 100),10,405.52,4055.22,normal
+Office Supplies Co.,Stapler,14,504.5,7062.94,normal
+Tech Innovators Inc.,Laptop Stand,8,1996.04,15968.36,normal
+Tech Innovators Inc.,Laptop Stand,13,1925.12,25026.52,normal
+Office Supplies Co.,A4 Paper Ream,8,252.97,2023.79,normal
+Global Paper Corp,A4 Paper Ream,4,243.26,973.03,normal
+Global Paper Corp,Envelopes (Box of 100),13,399.57,5194.46,normal
+Office Supplies Co.,Stapler,8,500.33,4002.6,normal
+Tech Innovators Inc.,Laptop Stand,8,2000.51,16004.11,normal
+Global Paper Corp,Envelopes (Box of 100),13,398.51,5180.6,normal
+Global Paper Corp,A4 Paper Ream,3,237.64,712.91,normal
+Tech Innovators Inc.,Wireless Mouse,1,1517.34,1517.34,normal
+Global Paper Corp,A4 Paper Ream,14,240.48,3366.71,normal
+Global Paper Corp,Envelopes (Box of 100),12,409.47,4913.63,normal
+Office Supplies Co.,A4 Paper Ream,3,248.49,745.46,normal
+Global Paper Corp,Envelopes (Box of 100),5,395.75,1978.76,normal
+Global Paper Corp,A4 Paper Ream,2,245.89,491.78,normal
+Global Paper Corp,A4 Paper Ream,7,248.02,1736.12,normal
+Global Paper Corp,Envelopes (Box of 100),2,394.84,789.67,normal
+Global Paper Corp,A4 Paper Ream,6,250.74,1504.45,normal
+Tech Innovators Inc.,Laptop Stand,2,1953.52,3907.04,normal
+Office Supplies Co.,Stapler,12,506.24,6074.88,normal
+Tech Innovators Inc.,Wireless Mouse,2,1523.6,3047.2,normal
+Office Supplies Co.,A4 Paper Ream,8,256.24,2049.95,normal
+Tech Innovators Inc.,Wireless Mouse,4,1492.65,5970.62,normal
+Tech Innovators Inc.,USB-C Cable,14,819.8,11477.23,normal
+Global Paper Corp,Envelopes (Box of 100),5,391.72,1958.6,normal
+Tech Innovators Inc.,Wireless Mouse,3,1520.56,4561.67,normal
+Global Paper Corp,Envelopes (Box of 100),6,395.9,2375.39,normal
+Office Supplies Co.,Stapler,13,491.21,6385.7,normal
+Tech Innovators Inc.,USB-C Cable,11,800.73,8808.01,normal
+Tech Innovators Inc.,Wireless Mouse,5,1527.06,7635.31,normal
+Office Supplies Co.,Stapler,11,495.92,5455.11,normal
+Office Supplies Co.,Stapler,7,504.85,3533.92,normal
+Tech Innovators Inc.,USB-C Cable,6,829.2,4975.21,normal
+Office Supplies Co.,Stapler,7,521.19,3648.32,normal
+Tech Innovators Inc.,USB-C Cable,5,794.94,3974.72,normal
+Global Paper Corp,A4 Paper Ream,13,234.0,3041.99,normal
+Global Paper Corp,A4 Paper Ream,9,249.35,2244.11,normal
+Global Paper Corp,A4 Paper Ream,4,244.61,978.43,normal
+Office Supplies Co.,Stapler,8,494.14,3953.09,normal
+Tech Innovators Inc.,USB-C Cable,9,799.12,7192.1,normal
+Office Supplies Co.,A4 Paper Ream,9,241.79,2176.09,normal
+Global Paper Corp,A4 Paper Ream,2,246.67,493.34,normal
+Office Supplies Co.,A4 Paper Ream,8,248.24,1985.9,normal
+Office Supplies Co.,Ink Cartridge,5,3061.08,15305.41,normal
+Office Supplies Co.,A4 Paper Ream,8,253.47,2027.73,normal
+Office Supplies Co.,Stapler,10,501.72,5017.15,normal
+Tech Innovators Inc.,Laptop Stand,4,1962.0,7848.01,normal
+Global Paper Corp,Envelopes (Box of 100),1,400.48,400.48,normal
+Tech Innovators Inc.,USB-C Cable,8,819.31,6554.46,normal
+Office Supplies Co.,Stapler,1,511.22,511.22,normal
+Office Supplies Co.,Ink Cartridge,12,2954.76,35457.16,normal
+Office Supplies Co.,Ink Cartridge,9,3008.11,27072.99,normal
+Office Supplies Co.,A4 Paper Ream,9,242.2,2179.77,normal
+Office Supplies Co.,Ink Cartridge,11,3053.1,33584.1,normal
+Global Paper Corp,Envelopes (Box of 100),11,399.18,4391.03,normal
+Global Paper Corp,A4 Paper Ream,9,241.24,2171.17,normal
+Global Paper Corp,A4 Paper Ream,5,243.75,1218.77,normal
+Office Supplies Co.,Ink Cartridge,13,2952.05,38376.65,normal
+Office Supplies Co.,A4 Paper Ream,14,254.42,3561.88,normal
+Tech Innovators Inc.,Wireless Mouse,5,1452.18,7260.91,normal
+Office Supplies Co.,Ink Cartridge,8,3010.3,24082.36,normal
+Global Paper Corp,A4 Paper Ream,5,234.12,1170.59,normal
+Tech Innovators Inc.,USB-C Cable,9,807.75,7269.73,normal
+Global Paper Corp,A4 Paper Ream,14,240.86,3372.04,normal
+Tech Innovators Inc.,USB-C Cable,13,804.87,10463.27,normal
+Tech Innovators Inc.,Wireless Mouse,2,1436.33,2872.66,normal
+Global Paper Corp,A4 Paper Ream,2,232.72,465.44,normal
+Tech Innovators Inc.,Laptop Stand,8,1963.67,15709.33,normal
+Tech Innovators Inc.,USB-C Cable,5,814.51,4072.53,normal
+Tech Innovators Inc.,USB-C Cable,5,798.62,3993.1,normal
+Office Supplies Co.,Ink Cartridge,9,2985.17,26866.53,normal
+Global Paper Corp,Envelopes (Box of 100),13,394.12,5123.52,normal
+Tech Innovators Inc.,Wireless Mouse,11,1465.01,16115.06,normal
+Office Supplies Co.,Ink Cartridge,11,2921.47,32136.2,normal
+Tech Innovators Inc.,Wireless Mouse,12,1515.74,18188.85,normal
+Office Supplies Co.,A4 Paper Ream,2,254.56,509.13,normal
+Global Paper Corp,Envelopes (Box of 100),12,393.07,4716.83,normal
+Tech Innovators Inc.,Laptop Stand,14,2063.39,28887.51,normal
+Tech Innovators Inc.,Wireless Mouse,6,1501.49,9008.96,normal
+Office Supplies Co.,Ink Cartridge,12,2980.9,35770.78,normal
+Tech Innovators Inc.,Wireless Mouse,10,1514.77,15147.69,normal
+Tech Innovators Inc.,Wireless Mouse,13,1508.23,19606.99,normal
+Office Supplies Co.,Stapler,12,487.48,5849.73,normal
+Global Paper Corp,A4 Paper Ream,3,247.68,743.05,normal
+Tech Innovators Inc.,Laptop Stand,8,1948.89,15591.16,normal
+Office Supplies Co.,A4 Paper Ream,14,245.36,3435.07,normal
+Office Supplies Co.,Stapler,4,490.4,1961.58,normal
+Global Paper Corp,Envelopes (Box of 100),4,392.56,1570.24,normal
+Office Supplies Co.,A4 Paper Ream,3,246.21,738.63,normal
+Office Supplies Co.,A4 Paper Ream,8,244.03,1952.23,normal
+Tech Innovators Inc.,Wireless Mouse,6,1538.33,9229.97,normal
+Global Paper Corp,A4 Paper Ream,5,256.13,1280.66,normal
+Tech Innovators Inc.,USB-C Cable,8,794.95,6359.59,normal
+Global Paper Corp,A4 Paper Ream,13,247.95,3223.34,normal
+Office Supplies Co.,A4 Paper Ream,6,251.63,1509.79,normal
+Tech Innovators Inc.,Laptop Stand,14,1959.7,27435.79,normal
+Global Paper Corp,Envelopes (Box of 100),13,403.77,5249.06,normal
+Global Paper Corp,A4 Paper Ream,11,245.8,2703.78,normal
+Office Supplies Co.,Stapler,8,506.43,4051.46,normal
+Office Supplies Co.,A4 Paper Ream,13,248.0,3223.98,normal
+Office Supplies Co.,Stapler,14,486.78,6814.86,normal
+Global Paper Corp,Envelopes (Box of 100),14,402.07,5628.93,normal
+Office Supplies Co.,A4 Paper Ream,12,248.4,2980.84,normal
+Office Supplies Co.,Stapler,12,504.59,6055.09,normal
+Tech Innovators Inc.,Wireless Mouse,3,1504.9,4514.7,normal
+Tech Innovators Inc.,Laptop Stand,3,1995.37,5986.12,normal
+Global Paper Corp,A4 Paper Ream,13,239.12,3108.54,normal
+Tech Innovators Inc.,USB-C Cable,6,803.86,4823.13,normal
+Office Supplies Co.,Stapler,8,496.57,3972.54,normal
+Global Paper Corp,A4 Paper Ream,2,247.21,494.42,normal
+Office Supplies Co.,Ink Cartridge,10,2975.95,29759.55,normal
+Tech Innovators Inc.,Wireless Mouse,11,1472.82,16201.06,normal
+Global Paper Corp,A4 Paper Ream,3,242.15,726.44,normal
+Tech Innovators Inc.,Laptop Stand,5,1982.87,9914.34,normal
+Office Supplies Co.,A4 Paper Ream,11,249.81,2747.96,normal
+Tech Innovators Inc.,Wireless Mouse,3,1506.5,4519.49,normal
+Global Paper Corp,Envelopes (Box of 100),2,395.72,791.45,normal
+Tech Innovators Inc.,Wireless Mouse,12,1479.12,17749.46,normal
+Office Supplies Co.,Ink Cartridge,7,3110.02,21770.17,normal
+Office Supplies Co.,Stapler,2,506.66,1013.32,normal
+Tech Innovators Inc.,USB-C Cable,4,792.67,3170.67,normal
+Office Supplies Co.,Stapler,11,500.44,5504.86,normal
+Tech Innovators Inc.,Wireless Mouse,9,1509.66,13586.91,normal
+Office Supplies Co.,A4 Paper Ream,7,253.96,1777.75,normal
+Office Supplies Co.,A4 Paper Ream,12,246.42,2957.08,normal
+Office Supplies Co.,Ink Cartridge,4,2929.56,11718.25,normal
+Office Supplies Co.,Stapler,5,474.89,2374.43,normal
+Global Paper Corp,Envelopes (Box of 100),14,397.59,5566.2,normal
+Office Supplies Co.,Ink Cartridge,4,3034.55,12138.18,normal
+Tech Innovators Inc.,Laptop Stand,3,1944.13,5832.4,normal
+Tech Innovators Inc.,USB-C Cable,6,808.04,4848.23,normal
+Office Supplies Co.,Ink Cartridge,12,3003.94,36047.29,normal
+Office Supplies Co.,Ink Cartridge,10,3030.59,30305.93,normal
+Global Paper Corp,A4 Paper Ream,2,250.3,500.6,normal
+Global Paper Corp,Envelopes (Box of 100),6,393.09,2358.54,normal
+Office Supplies Co.,Stapler,1,497.05,497.05,normal
+Tech Innovators Inc.,Laptop Stand,7,1985.9,13901.32,normal
+Global Paper Corp,Envelopes (Box of 100),5,402.3,2011.48,normal
+Global Paper Corp,Envelopes (Box of 100),13,407.77,5301.04,normal
+Tech Innovators Inc.,Wireless Mouse,11,1529.07,16819.82,normal
+Office Supplies Co.,Ink Cartridge,11,3104.75,34152.24,normal
+Tech Innovators Inc.,Wireless Mouse,14,1478.08,20693.08,normal
+Global Paper Corp,A4 Paper Ream,4,249.58,998.31,normal
+Tech Innovators Inc.,USB-C Cable,1,786.46,786.46,normal
+Global Paper Corp,Envelopes (Box of 100),11,407.91,4486.96,normal
+Office Supplies Co.,Stapler,3,500.92,1502.77,normal
+Office Supplies Co.,Ink Cartridge,2,2932.78,5865.56,normal
+Office Supplies Co.,Stapler,7,495.84,3470.88,normal
+Office Supplies Co.,Stapler,8,496.7,3973.6,normal
+Tech Innovators Inc.,USB-C Cable,8,797.11,6376.89,normal
+Office Supplies Co.,Ink Cartridge,9,3058.43,27525.89,normal
+Global Paper Corp,Envelopes (Box of 100),12,418.49,5021.93,normal
+Global Paper Corp,Envelopes (Box of 100),5,421.79,2108.93,normal
+Global Paper Corp,A4 Paper Ream,12,249.59,2995.1,normal
+Office Supplies Co.,Stapler,2,504.55,1009.1,normal
+Global Paper Corp,Envelopes (Box of 100),5,386.53,1932.66,normal
+Tech Innovators Inc.,Laptop Stand,1,2042.93,2042.93,normal
+Tech Innovators Inc.,Wireless Mouse,8,1511.84,12094.7,normal
+Tech Innovators Inc.,USB-C Cable,3,775.76,2327.28,normal
+Office Supplies Co.,A4 Paper Ream,11,253.81,2791.88,normal
+Office Supplies Co.,A4 Paper Ream,14,245.69,3439.68,normal
+Global Paper Corp,A4 Paper Ream,3,250.9,752.69,normal
+Global Paper Corp,A4 Paper Ream,9,238.85,2149.69,normal
+Global Paper Corp,A4 Paper Ream,4,242.59,970.36,normal
+Tech Innovators Inc.,Wireless Mouse,1,1512.05,1512.05,normal
+Tech Innovators Inc.,Wireless Mouse,14,1477.65,20687.08,normal
+Office Supplies Co.,A4 Paper Ream,3,255.53,766.58,normal
+Global Paper Corp,A4 Paper Ream,14,241.59,3382.29,normal
+Tech Innovators Inc.,USB-C Cable,12,813.03,9756.35,normal
+Tech Innovators Inc.,Laptop Stand,3,1957.43,5872.28,normal
+Office Supplies Co.,A4 Paper Ream,14,254.99,3569.85,normal
+Tech Innovators Inc.,Laptop Stand,12,2043.43,24521.17,normal
+Global Paper Corp,Envelopes (Box of 100),11,419.28,4612.05,normal
+Office Supplies Co.,Ink Cartridge,4,3015.42,12061.66,normal
+Office Supplies Co.,Stapler,7,486.56,3405.94,normal
+Office Supplies Co.,A4 Paper Ream,6,257.78,1546.7,normal
+Office Supplies Co.,Stapler,7,514.86,3603.99,normal
+Tech Innovators Inc.,Wireless Mouse,13,1498.94,19486.23,normal
+Tech Innovators Inc.,Laptop Stand,4,2043.72,8174.89,normal
+Tech Innovators Inc.,USB-C Cable,11,796.75,8764.29,normal
+Global Paper Corp,Envelopes (Box of 100),13,395.02,5135.29,normal
+Tech Innovators Inc.,Laptop Stand,10,2044.27,20442.73,normal
+Tech Innovators Inc.,Wireless Mouse,9,1475.83,13282.49,normal
+Office Supplies Co.,Ink Cartridge,14,2992.41,41893.68,normal
+Global Paper Corp,Envelopes (Box of 100),12,416.65,4999.86,normal
+Office Supplies Co.,Stapler,14,501.14,7015.89,normal
+Tech Innovators Inc.,Laptop Stand,7,2036.72,14257.06,normal
+Global Paper Corp,A4 Paper Ream,9,245.39,2208.47,normal
+Tech Innovators Inc.,Wireless Mouse,5,1534.65,7673.24,normal
+Global Paper Corp,Envelopes (Box of 100),14,395.25,5533.45,normal
+Office Supplies Co.,Ink Cartridge,11,2992.22,32914.45,normal
+Global Paper Corp,A4 Paper Ream,5,246.69,1233.44,normal
+Tech Innovators Inc.,USB-C Cable,10,831.54,8315.42,normal
+Tech Innovators Inc.,Laptop Stand,14,2023.87,28334.21,normal
+Tech Innovators Inc.,USB-C Cable,9,823.5,7411.51,normal
+Office Supplies Co.,Stapler,8,482.86,3862.89,normal
+Global Paper Corp,Envelopes (Box of 100),13,394.51,5128.61,normal
+Office Supplies Co.,Stapler,11,497.25,5469.73,normal
+Tech Innovators Inc.,Wireless Mouse,13,1489.22,19359.84,normal
+Tech Innovators Inc.,Wireless Mouse,7,1471.14,10297.99,normal
+Global Paper Corp,Envelopes (Box of 100),11,409.52,4504.73,normal
+Office Supplies Co.,Stapler,13,498.67,6482.71,normal
+Global Paper Corp,A4 Paper Ream,2,237.66,475.31,normal
+Office Supplies Co.,A4 Paper Ream,14,256.8,3595.2,normal
+Office Supplies Co.,Stapler,11,500.0,5499.99,normal
+Global Paper Corp,A4 Paper Ream,6,242.21,1453.24,normal
+Office Supplies Co.,A4 Paper Ream,9,252.44,2271.93,normal
+Global Paper Corp,Envelopes (Box of 100),5,394.28,1971.41,normal
+Global Paper Corp,A4 Paper Ream,8,251.18,2009.46,normal
+Tech Innovators Inc.,Wireless Mouse,6,1505.5,9033.02,normal
+Office Supplies Co.,A4 Paper Ream,13,247.19,3213.47,normal
+Office Supplies Co.,Stapler,12,500.59,6007.03,normal
+Global Paper Corp,Envelopes (Box of 100),5,401.35,2006.73,normal
+Global Paper Corp,Envelopes (Box of 100),10,395.59,3955.93,normal
+Tech Innovators Inc.,USB-C Cable,8,796.51,6372.05,normal
+Tech Innovators Inc.,Laptop Stand,8,2043.74,16349.9,normal
+Tech Innovators Inc.,USB-C Cable,14,773.9,10834.66,normal
+Office Supplies Co.,Ink Cartridge,14,3024.47,42342.63,normal
+Tech Innovators Inc.,Laptop Stand,12,1984.67,23816.08,normal
+Tech Innovators Inc.,Wireless Mouse,1,1465.8,1465.8,normal
+Tech Innovators Inc.,Wireless Mouse,2,1489.6,2979.2,normal
+Tech Innovators Inc.,Laptop Stand,6,2010.93,12065.57,normal
+Tech Innovators Inc.,Laptop Stand,8,1947.02,15576.13,normal
+Global Paper Corp,Envelopes (Box of 100),8,404.03,3232.22,normal
+Global Paper Corp,A4 Paper Ream,10,232.83,2328.29,normal
+Tech Innovators Inc.,Laptop Stand,3,2005.74,6017.22,normal
+Office Supplies Co.,Ink Cartridge,2,2976.12,5952.23,normal
+Office Supplies Co.,Ink Cartridge,8,2992.55,23940.36,normal
+Office Supplies Co.,Stapler,6,491.63,2949.79,normal
+Tech Innovators Inc.,Wireless Mouse,2,1494.05,2988.11,normal
+Office Supplies Co.,Ink Cartridge,5,2986.87,14934.36,normal
+Office Supplies Co.,Stapler,14,491.88,6886.33,normal
+Tech Innovators Inc.,Wireless Mouse,8,1519.75,12157.98,normal
+Office Supplies Co.,Ink Cartridge,2,2996.26,5992.51,normal
+Office Supplies Co.,Ink Cartridge,7,3054.45,21381.15,normal
+Global Paper Corp,A4 Paper Ream,8,247.36,1978.89,normal
+Office Supplies Co.,Stapler,14,514.16,7198.27,normal
+Office Supplies Co.,A4 Paper Ream,4,246.93,987.74,normal
+Global Paper Corp,Envelopes (Box of 100),8,394.34,3154.68,normal
+Tech Innovators Inc.,Laptop Stand,9,1976.06,17784.51,normal
+Global Paper Corp,A4 Paper Ream,11,242.78,2670.56,normal
+Tech Innovators Inc.,USB-C Cable,2,765.83,1531.65,normal
+Global Paper Corp,Envelopes (Box of 100),10,406.95,4069.48,normal
+Office Supplies Co.,A4 Paper Ream,9,250.5,2254.5,normal
+Global Paper Corp,Envelopes (Box of 100),10,393.27,3932.66,normal
+Office Supplies Co.,Ink Cartridge,11,3044.7,33491.68,normal
+Global Paper Corp,A4 Paper Ream,1,240.16,240.16,normal
+Office Supplies Co.,Ink Cartridge,5,2991.16,14955.81,normal
+Office Supplies Co.,A4 Paper Ream,1,238.46,238.46,normal
+Tech Innovators Inc.,USB-C Cable,14,799.31,11190.34,normal
+Office Supplies Co.,Stapler,7,494.09,3458.6,normal
+Tech Innovators Inc.,USB-C Cable,6,808.13,4848.78,normal
+Office Supplies Co.,Ink Cartridge,1,2928.58,2928.58,normal
+Tech Innovators Inc.,Wireless Mouse,10,1483.89,14838.93,normal
+Tech Innovators Inc.,Wireless Mouse,14,1477.92,20690.92,normal
+Office Supplies Co.,A4 Paper Ream,8,248.07,1984.57,normal
+Office Supplies Co.,Ink Cartridge,9,3048.04,27432.33,normal
+Global Paper Corp,A4 Paper Ream,2,242.44,484.88,normal
+Office Supplies Co.,Stapler,9,501.12,4510.1,normal
+Office Supplies Co.,A4 Paper Ream,14,245.43,3436.07,normal
+Tech Innovators Inc.,USB-C Cable,12,830.48,9965.75,normal
+Tech Innovators Inc.,Wireless Mouse,8,1503.52,12028.17,normal
+Global Paper Corp,A4 Paper Ream,4,242.25,969.02,normal
+Global Paper Corp,Envelopes (Box of 100),8,391.41,3131.32,normal
+Tech Innovators Inc.,Laptop Stand,8,2028.36,16226.88,normal
+Global Paper Corp,Envelopes (Box of 100),9,400.64,3605.75,normal
+Office Supplies Co.,Ink Cartridge,9,2993.13,26938.18,normal
+Office Supplies Co.,A4 Paper Ream,10,244.51,2445.05,normal
+Global Paper Corp,A4 Paper Ream,2,245.99,491.99,normal
+Global Paper Corp,A4 Paper Ream,12,242.61,2911.27,normal
+Tech Innovators Inc.,USB-C Cable,2,815.44,1630.87,normal
+Tech Innovators Inc.,Wireless Mouse,14,1494.87,20928.18,normal
+Global Paper Corp,Envelopes (Box of 100),1,398.31,398.31,normal
+Office Supplies Co.,Stapler,2,498.12,996.24,normal
+Office Supplies Co.,A4 Paper Ream,2,247.87,495.73,normal
+Office Supplies Co.,Stapler,2,499.44,998.88,normal
+Global Paper Corp,A4 Paper Ream,4,246.46,985.83,normal
+Office Supplies Co.,Stapler,8,493.68,3949.46,normal
+Tech Innovators Inc.,Laptop Stand,6,2047.8,12286.77,normal
+Global Paper Corp,Envelopes (Box of 100),5,407.05,2035.23,normal
+Global Paper Corp,Envelopes (Box of 100),11,398.29,4381.22,normal
+Tech Innovators Inc.,Wireless Mouse,4,1555.4,6221.62,normal
+Global Paper Corp,A4 Paper Ream,10,244.61,2446.07,normal
+Tech Innovators Inc.,Laptop Stand,1,2054.04,2054.04,normal
+Global Paper Corp,A4 Paper Ream,6,236.76,1420.53,normal
+Global Paper Corp,Envelopes (Box of 100),11,394.88,4343.72,normal
+Tech Innovators Inc.,USB-C Cable,2,817.79,1635.59,normal
+Global Paper Corp,A4 Paper Ream,4,246.76,987.04,normal
+Tech Innovators Inc.,USB-C Cable,10,819.24,8192.37,normal
+Tech Innovators Inc.,Wireless Mouse,10,1496.76,14967.62,normal
+Global Paper Corp,Envelopes (Box of 100),14,404.98,5669.77,normal
+Tech Innovators Inc.,Laptop Stand,12,2023.85,24286.15,normal
+Tech Innovators Inc.,Laptop Stand,6,2008.09,12048.53,normal
+Tech Innovators Inc.,Wireless Mouse,7,1483.24,10382.69,normal
+Tech Innovators Inc.,USB-C Cable,11,766.94,8436.37,normal
+Tech Innovators Inc.,Laptop Stand,12,2013.57,24162.8,normal
+Global Paper Corp,A4 Paper Ream,14,248.71,3481.87,normal
+Tech Innovators Inc.,Laptop Stand,2,1947.05,3894.11,normal
+Global Paper Corp,Envelopes (Box of 100),14,407.0,5697.96,normal
+Global Paper Corp,A4 Paper Ream,9,251.0,2258.96,normal
+Office Supplies Co.,A4 Paper Ream,6,243.46,1460.77,normal
+Global Paper Corp,Envelopes (Box of 100),10,400.68,4006.78,normal
+Tech Innovators Inc.,Wireless Mouse,3,1522.09,4566.27,normal
+Global Paper Corp,A4 Paper Ream,9,252.56,2273.04,normal
+Office Supplies Co.,Stapler,4,493.43,1973.73,normal
+Tech Innovators Inc.,Laptop Stand,8,1983.64,15869.08,normal
+Office Supplies Co.,A4 Paper Ream,1,249.61,249.61,normal
+Tech Innovators Inc.,Laptop Stand,13,2014.09,26183.19,normal
+Office Supplies Co.,Ink Cartridge,9,3071.92,27647.25,normal
+Tech Innovators Inc.,Laptop Stand,2,2007.79,4015.57,normal
+Office Supplies Co.,Stapler,2,502.68,1005.37,normal
+Global Paper Corp,Envelopes (Box of 100),2,394.09,788.17,normal
+Global Paper Corp,Envelopes (Box of 100),13,388.15,5045.93,normal
+Tech Innovators Inc.,Laptop Stand,12,2011.08,24132.98,normal
+Global Paper Corp,Envelopes (Box of 100),13,405.7,5274.08,normal
+Global Paper Corp,A4 Paper Ream,4,245.88,983.53,normal
+Tech Innovators Inc.,USB-C Cable,8,800.9,6407.21,normal
+Tech Innovators Inc.,Laptop Stand,13,2025.34,26329.47,normal
+Global Paper Corp,Envelopes (Box of 100),5,408.65,2043.24,normal
+Office Supplies Co.,Ink Cartridge,4,2966.49,11865.94,normal
+Global Paper Corp,Envelopes (Box of 100),2,404.44,808.87,normal
+Global Paper Corp,A4 Paper Ream,1,251.61,251.61,normal
+Tech Innovators Inc.,USB-C Cable,7,804.27,5629.89,normal
+Global Paper Corp,Envelopes (Box of 100),2,389.83,779.66,normal
+Tech Innovators Inc.,Wireless Mouse,7,1449.56,10146.89,normal
+Office Supplies Co.,Stapler,14,485.79,6801.04,normal
+Tech Innovators Inc.,Wireless Mouse,7,1528.94,10702.57,normal
+Tech Innovators Inc.,Wireless Mouse,10,1474.9,14748.95,normal
+Tech Innovators Inc.,USB-C Cable,2,812.66,1625.32,normal
+Tech Innovators Inc.,USB-C Cable,13,781.51,10159.6,normal
+Global Paper Corp,A4 Paper Ream,5,239.71,1198.55,normal
+Office Supplies Co.,A4 Paper Ream,9,264.31,2378.77,normal
+Office Supplies Co.,Ink Cartridge,10,3008.56,30085.62,normal
+Global Paper Corp,A4 Paper Ream,10,241.76,2417.62,normal
+Tech Innovators Inc.,Wireless Mouse,9,1525.08,13725.7,normal
+Tech Innovators Inc.,Laptop Stand,6,1995.09,11970.52,normal
+Tech Innovators Inc.,Laptop Stand,3,1965.9,5897.7,normal
+Tech Innovators Inc.,Laptop Stand,5,1979.61,9898.03,normal
+Office Supplies Co.,Stapler,2,517.07,1034.15,normal
+Office Supplies Co.,A4 Paper Ream,14,244.52,3423.3,normal
+Tech Innovators Inc.,Wireless Mouse,1,1442.14,1442.14,normal
+Global Paper Corp,Envelopes (Box of 100),5,414.79,2073.95,normal
+Tech Innovators Inc.,Laptop Stand,8,1992.5,15939.99,normal
+Tech Innovators Inc.,USB-C Cable,5,784.77,3923.83,normal
+Global Paper Corp,A4 Paper Ream,9,241.99,2177.94,normal
+Office Supplies Co.,Ink Cartridge,13,2978.42,38719.45,normal
+Global Paper Corp,A4 Paper Ream,9,243.4,2190.57,normal
+Tech Innovators Inc.,Wireless Mouse,12,1519.87,18238.43,normal
+Office Supplies Co.,A4 Paper Ream,11,250.25,2752.74,normal
+Tech Innovators Inc.,Wireless Mouse,13,1496.33,19452.34,normal
+Global Paper Corp,A4 Paper Ream,11,235.85,2594.35,normal
+Tech Innovators Inc.,USB-C Cable,2,807.54,1615.07,normal
+Tech Innovators Inc.,USB-C Cable,1,775.81,775.81,normal
+Global Paper Corp,A4 Paper Ream,5,236.31,1181.57,normal
+Office Supplies Co.,Stapler,5,493.51,2467.54,normal
+Tech Innovators Inc.,Wireless Mouse,1,1479.5,1479.5,normal
+Office Supplies Co.,Stapler,5,484.04,2420.18,normal
+Tech Innovators Inc.,Wireless Mouse,3,1533.21,4599.62,normal
+Global Paper Corp,Envelopes (Box of 100),3,386.78,1160.34,normal
+Tech Innovators Inc.,Laptop Stand,2,1999.95,3999.9,normal
+Tech Innovators Inc.,USB-C Cable,6,767.09,4602.53,normal
+Global Paper Corp,A4 Paper Ream,8,249.98,1999.87,normal
+Tech Innovators Inc.,Wireless Mouse,4,1539.35,3978.75,anomaly
+Global Paper Corp,Envelopes (Box of 100),9,403.4,2177.45,anomaly
+Global Paper Corp,Envelopes (Box of 100),11,976.74,10744.12,anomaly
+Global Paper Corp,Envelopes (Box of 100),1,392.05,249.9,anomaly
+Tech Innovators Inc.,Wireless Mouse,59,1427.28,84209.74,anomaly
+Tech Innovators Inc.,Laptop Stand,13,4936.15,64170.0,anomaly
+Office Supplies Co.,Ink Cartridge,88,3047.81,268206.88,anomaly
+Office Supplies Co.,Ink Cartridge,13,3125.02,22032.48,anomaly
+Office Supplies Co.,Stapler,13,512.02,3955.92,anomaly
+Global Paper Corp,Envelopes (Box of 100),2,406.13,609.01,anomaly
+Global Paper Corp,A4 Paper Ream,69,250.87,17310.27,anomaly
+Global Paper Corp,A4 Paper Ream,4,465.32,1861.27,anomaly
+Office Supplies Co.,A4 Paper Ream,4,255.29,801.52,anomaly
+Global Paper Corp,Envelopes (Box of 100),67,404.96,27132.05,anomaly
+Global Paper Corp,Envelopes (Box of 100),57,398.75,22728.66,anomaly
+Tech Innovators Inc.,USB-C Cable,81,791.43,64105.93,anomaly
+Office Supplies Co.,Ink Cartridge,65,3041.49,197696.88,anomaly
+Tech Innovators Inc.,Laptop Stand,8,2023.88,11507.91,anomaly
+Global Paper Corp,Envelopes (Box of 100),3,858.55,2575.65,anomaly
+Tech Innovators Inc.,Wireless Mouse,14,2324.23,32539.25,anomaly
+Office Supplies Co.,A4 Paper Ream,55,242.7,13348.59,anomaly
+Tech Innovators Inc.,Laptop Stand,78,1954.63,152461.39,anomaly
+Office Supplies Co.,A4 Paper Ream,1,511.96,511.96,anomaly
+Global Paper Corp,Envelopes (Box of 100),12,408.27,2791.96,anomaly
+Office Supplies Co.,Stapler,5,1075.66,5378.3,anomaly
